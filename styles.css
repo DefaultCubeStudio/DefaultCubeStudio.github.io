@@ -123,6 +123,7 @@ h3 { font-size: var(--text-title); line-height: 1.15; letter-spacing: -0.02em; }
 /* ---------- founding offer ---------- */
 .offer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
 .offer__price { font: 800 clamp(4.5rem, 14vw, 14rem)/0.86 var(--font-display); letter-spacing: -0.06em; font-variant-numeric: tabular-nums; overflow-wrap: break-word; min-width: 0; }
+.offer__price--wide { font-size: clamp(4rem, 10vw, 10.5rem); white-space: nowrap; }
 .offer__side > * + * { margin-top: var(--space-lg); }
 .offer__side .lead { color: var(--color-ink); }
 
